@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block title %}TechNova | Home{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-text">
+        <h1>Innovative<br>Digital Solutions<br>for a Smarter <span class="accent">Future</span></h1>
+        <p>Web Development &bull; AI Integration &bull; Business Automation</p>
+        <div class="hero-buttons">
+            <a href="{{ url_for('services') }}" class="btn btn-primary">Explore Our Services &rarr;</a>
+            <a href="{{ url_for('about') }}#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+    </div>
+    <div class="hero-art">&lt;/&gt;</div>
+</section>
+
+<section class="section">
+    <h2 class="section-title">Our Services at a Glance</h2>
+    <div class="cards-4">
+        <div class="card">
+            <div class="icon">&#127760;</div>
+            <h3>Web Development</h3>
+            <p>Modern, responsive websites and web apps.</p>
+        </div>
+        <div class="card">
+            <div class="icon">&#129302;</div>
+            <h3>AI Integration</h3>
+            <p>Smart solutions powered by AI.</p>
+        </div>
+        <div class="card">
+            <div class="icon">&#9881;&#65039;</div>
+            <h3>Business Automation</h3>
+            <p>Automate tasks and boost productivity.</p>
+        </div>
+        <div class="card">
+            <div class="icon">&#128451;&#65039;</div>
+            <h3>Database Solutions</h3>
+            <p>Secure and scalable database systems.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2 class="section-title">Our Work</h2>
+    <p class="section-sub">Explore some of our recent projects</p>
+    <div class="cards-3" id="projectGrid">
+        <p class="muted">Loading projects...</p>
+    </div>
+</section>
+
+<section class="cta">
+    <div>
+        <h3>Let's Build Something Amazing Together!</h3>
+        <p>Get in touch today for your project or enquiry.</p>
+    </div>
+    <a href="{{ url_for('about') }}#contact" class="btn btn-light">Contact Us &rarr;</a>
+</section>
+{% endblock %}
