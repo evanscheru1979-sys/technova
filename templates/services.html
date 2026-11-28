@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% block title %}TechNova | Services{% endblock %}
+
+{% block content %}
+<section class="page-hero">
+    <h1>Our Services</h1>
+    <p>Turning ideas into powerful digital solutions</p>
+</section>
+
+<section class="section light">
+    <div class="service-row">
+        <div class="service-img">&#128187;</div>
+        <div>
+            <h3>Web Development</h3>
+            <p>From business websites to complex web applications, we build fast, secure and responsive solutions.</p>
+            <ul class="checks">
+                <li>Modern technologies</li>
+                <li>Mobile-friendly design</li>
+                <li>SEO optimized</li>
+            </ul>
+            <a href="{{ url_for('about') }}#contact" class="btn btn-outline-dark">Learn More &rarr;</a>
+        </div>
+    </div>
+
+    <div class="service-row">
+        <div class="service-img">&#129504;</div>
+        <div>
+            <h3>AI Integration</h3>
+            <p>Harness the power of Artificial Intelligence to automate tasks and enhance user experience.</p>
+            <ul class="checks">
+                <li>Chatbots &amp; AI assistants</li>
+                <li>Predictive analytics</li>
+                <li>Smart automation</li>
+            </ul>
+            <a href="{{ url_for('about') }}#contact" class="btn btn-outline-dark">Learn More &rarr;</a>
+        </div>
+    </div>
+
+    <div class="service-row">
+        <div class="service-img">&#9881;&#65039;</div>
+        <div>
+            <h3>Business Automation</h3>
+            <p>Streamline your workflows and save time with intelligent automation solutions.</p>
+            <ul class="checks">
+                <li>Workflow automation</li>
+                <li>API integrations</li>
+                <li>Productivity tools</li>
+            </ul>
+            <a href="{{ url_for('about') }}#contact" class="btn btn-outline-dark">Learn More &rarr;</a>
+        </div>
+    </div>
+
+    <div class="service-row">
+        <div class="service-img">&#128451;&#65039;</div>
+        <div>
+            <h3>Database Solutions</h3>
+            <p>Reliable and scalable database systems for your applications.</p>
+            <ul class="checks">
+                <li>MySQL, PostgreSQL, MongoDB</li>
+                <li>Secure &amp; optimized</li>
+                <li>Backup &amp; migration</li>
+            </ul>
+            <a href="{{ url_for('about') }}#contact" class="btn btn-outline-dark">Learn More &rarr;</a>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div>
+        <h3>Ready to get started?</h3>
+        <p>Contact us today for a free consultation.</p>
+    </div>
+    <a href="{{ url_for('about') }}#contact" class="btn btn-light">Contact Us &rarr;</a>
+</section>
+{% endblock %}
