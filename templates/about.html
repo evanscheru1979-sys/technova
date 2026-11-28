@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}TechNova | About{% endblock %}
+
+{% block content %}
+<section class="page-hero">
+    <h1>About TechNova</h1>
+    <p>Building a smarter, more connected world</p>
+</section>
+
+<section class="section about-text">
+    <p>TechNova is a forward-thinking technology company dedicated to delivering innovative digital solutions. We combine creativity, technical expertise and a passion for technology to help individuals, businesses and institutions thrive in the digital age.</p>
+    <a href="{{ url_for('services') }}" class="btn btn-primary">Learn More About Us &rarr;</a>
+</section>
+
+<section class="section">
+    <h2 class="section-title">Our Mission &amp; Vision</h2>
+    <div class="cards-2">
+        <div class="card">
+            <div class="icon">&#127919;</div>
+            <h3>Our Mission</h3>
+            <p>To empower our clients with cutting-edge technology and exceptional service.</p>
+        </div>
+        <div class="card">
+            <div class="icon">&#128065;&#65039;</div>
+            <h3>Our Vision</h3>
+            <p>To be a global leader in innovative digital solutions.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section contact" id="contact">
+    <div class="contact-info">
+        <h2>Get in Touch</h2>
+        <p class="muted">We'd love to hear from you!</p>
+        <p><strong>Email</strong><br>info@technova.co.ke</p>
+        <p><strong>Phone</strong><br>+254 700 123 456</p>
+        <p><strong>Our Office</strong><br>Nairobi, Kenya</p>
+    </div>
+
+    <form id="contactForm" class="contact-form">
+        <input type="text" id="cName" placeholder="Your Name" required>
+        <input type="email" id="cEmail" placeholder="Your Email" required>
+        <textarea id="cMessage" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message &rarr;</button>
+        <p id="contactMsg" class="form-msg"></p>
+    </form>
+</section>
+{% endblock %}
